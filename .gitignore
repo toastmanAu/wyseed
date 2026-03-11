@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.o
+*.a
+test_*
+!tests/
